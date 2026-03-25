@@ -53,6 +53,7 @@ void output (int& mother, int& father) {
 		cout << "   |------|------|\n";
 		cout << "\n25% chance child will be a female carrier" << endl;
 		cout << "\n 25% chance child will be a colorblind male" << endl;
+		cout << "\n50% chance child will be normal vision male/female" << endl; 
 	} else if (father == 2 && mother == 2) {
 		cout << "      Xc      Y   \n";
 		cout << "   |------|------|\n";
@@ -63,6 +64,7 @@ void output (int& mother, int& father) {
 		cout << "\n25% chance child will be a carrier female" << endl;
 		cout << "\n25% chance child will be a colorblind female" << endl;
 		cout << "\n25% chance child will be a colorblind male" << endl;
+		cout << "\n25% chance child will be a normal vision male" << endl;
 	} else if (father == 1&& mother == 3) {
 		cout << "       X      Y   \n";
 		cout << "   |------|------|\n";
