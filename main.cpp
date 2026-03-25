@@ -42,7 +42,8 @@ void output (int& mother, int& father) {
 		cout << "   |------|------|\n";
 		cout << " X |  xcx |  xy  |\n";
 		cout << "   |------|------|\n";
-		cout << "\nThere is a 50% chance your child is colorblind." << endl;
+		cout << "\n50% chance child will be a female carrier" << endl;
+		cout << "\n50% chance child will be a non-colorblind male." << endl;
 	} else if (father == 1 && mother == 2) {
 		cout << "       X      Y   \n";
 		cout << "   |------|------|\n";
@@ -50,7 +51,8 @@ void output (int& mother, int& father) {
 		cout << "   |------|------|\n";
 		cout << " Xc|  xxc |  xcy |\n";
 		cout << "   |------|------|\n";
-		cout << "\nThere is a 50% chance your child is colorblind." << endl;
+		cout << "\n25% chance child will be a female carrier" << endl;
+		cout << "\n 25% chance child will be a colorblind male" << endl;
 	} else if (father == 2 && mother == 2) {
 		cout << "      Xc      Y   \n";
 		cout << "   |------|------|\n";
@@ -58,7 +60,9 @@ void output (int& mother, int& father) {
 		cout << "   |------|------|\n";
 		cout << " Xc| xcxc |  xcy |\n";
 		cout << "   |------|------|\n";
-		cout << "\nThere is a 75% chance your child is colorblind." << endl;
+		cout << "\n25% chance child will be a carrier female" << endl;
+		cout << "\n25% chance child will be a colorblind female" << endl;
+		cout << "\n25% chance child will be a colorblind male" << endl;
 	} else if (father == 1&& mother == 3) {
 		cout << "       X      Y   \n";
 		cout << "   |------|------|\n";
@@ -66,7 +70,8 @@ void output (int& mother, int& father) {
 		cout << "   |------|------|\n";
 		cout << " Xc|  xcx |  xcy |\n";
 		cout << "   |------|------|\n";
-		cout << "\nThere is a 100% chance your child is colorblind." << endl;
+		cout << "\n50% chance child will be a carrier female" << endl;
+		cout << "\n50% chance child will be a colorblind male" << endl;
 	} else if (father == 2 && mother == 3) {
 		cout << "      Xc      Y   \n";
 		cout << "   |------|------|\n";
@@ -74,7 +79,8 @@ void output (int& mother, int& father) {
 		cout << "   |------|------|\n";
 		cout << " Xc| xcxc |  xcy |\n";
 		cout << "   |------|------|\n";
-		cout << "\nThere is a 50% chance your child is colorblind." << endl;
+		cout << "\n50% chance child is a colorblind female." << endl;
+		cout << "\n50% chance child is a colorblind male";
 	} else {
 		cout << "\nInvalid inputs, try again." << endl;
 	}
