@@ -1,0 +1,87 @@
+#include <iostream>
+using namespace std;
+
+void input (int& mother, int& father);
+void output (int& mother, int& father);
+void loop (int& repeat); // Functions to be stored
+
+int main() {
+	int mother;
+	int father;
+	int repeat; //Variables to be stored
+
+	cout << "~~ Colorblindness Prediction Test ~~" << endl;
+	do {
+	input (mother, father);
+	output (mother, father);
+	loop (repeat); // Functions to be stored
+} while (repeat == 1);
+	return 0;
+}
+
+void input (int& mother, int& father) {     //Take the user's input here
+	cout << "\nMother: 1 if normal vision, 2 if silent carrier, 3 if colorblind: ";
+	cin >> mother;
+	cout << "\nFather: 1 if normal vision, 2 if colorblind: ";
+	cin >> father;
+}
+
+void output (int& mother, int& father) {
+	if (father == 1 && mother == 1) {
+		cout << "      X       Y   \n";
+		cout << "   |------|------|\n";
+		cout << " X |  xx  |  xy  |\n";
+		cout << "   |------|------|\n";
+		cout << " X |  xx  |  xy  |\n";
+		cout << "   |------|------|\n";
+		cout << "\nThere is a 0% chance your child is colorblind." << endl;
+	} else if (father == 2 && mother == 1) {
+		cout << "      Xc      Y   \n";
+		cout << "   |------|------|\n";
+		cout << " X |  xcx |  xy  |\n";
+		cout << "   |------|------|\n";
+		cout << " X |  xcx |  xy  |\n";
+		cout << "   |------|------|\n";
+		cout << "\nThere is a 50% chance your child is colorblind." << endl;
+	} else if (father == 1 && mother == 2) {
+		cout << "       X      Y   \n";
+		cout << "   |------|------|\n";
+		cout << " X |  xx  |  xy  |\n";
+		cout << "   |------|------|\n";
+		cout << " Xc|  xxc |  xcy |\n";
+		cout << "   |------|------|\n";
+		cout << "\nThere is a 50% chance your child is colorblind." << endl;
+	} else if (father == 2 && mother == 2) {
+		cout << "      Xc      Y   \n";
+		cout << "   |------|------|\n";
+		cout << " X |  xcx |  xy  |\n";
+		cout << "   |------|------|\n";
+		cout << " Xc| xcxc |  xcy |\n";
+		cout << "   |------|------|\n";
+		cout << "\nThere is a 75% chance your child is colorblind." << endl;
+	} else if (father == 1&& mother == 3) {
+		cout << "       X      Y   \n";
+		cout << "   |------|------|\n";
+		cout << " Xc|  xxc |  xcy |\n";
+		cout << "   |------|------|\n";
+		cout << " Xc|  xcx |  xcy |\n";
+		cout << "   |------|------|\n";
+		cout << "\nThere is a 100% chance your child is colorblind." << endl;
+	} else if (father == 2 && mother == 3) {
+		cout << "      Xc      Y   \n";
+		cout << "   |------|------|\n";
+		cout << " Xc| xcxc | xcy  |\n";
+		cout << "   |------|------|\n";
+		cout << " Xc| xcxc |  xcy |\n";
+		cout << "   |------|------|\n";
+		cout << "\nThere is a 50% chance your child is colorblind." << endl;
+	} else {
+		cout << "\nInvalid inputs, try again." << endl;
+	}
+}
+
+void loop (int& repeat) {
+    cout << "\nWould you like to run the program again?" << endl;
+    cout << "\n1 to continue, any other number to stop: " << endl;
+    cin >> repeat;
+}
