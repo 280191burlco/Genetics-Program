@@ -1,20 +1,24 @@
 #include <iostream>
 using namespace std;
 
-void input (int& mother, int& father);
-void output (int& mother, int& father);
-void loop (int& repeat); // Functions to be stored
+//Functions being stored
+void input (int& mother, int& father); //Input function
+void output (int& mother, int& father); //Output function
+void loop (int& repeat); // Loop when program finishes
 
 int main() {
+	//Variables stored
 	int mother;
 	int father;
-	int repeat; //Variables to be stored
+	int repeat; 
 
 	cout << "~~ Colorblindness Prediction Test ~~" << endl;
+
+	//Call functions
 	do {
 	input (mother, father);
 	output (mother, father);
-	loop (repeat); // Functions to be stored
+	loop (repeat); 
 } while (repeat == 1);
 	return 0;
 }
@@ -26,7 +30,7 @@ void input (int& mother, int& father) {     //Take the user's input here
 	cin >> father;
 }
 
-void output (int& mother, int& father) {
+void output (int& mother, int& father) { //Show the output
 	if (father == 1 && mother == 1) {
 		cout << "      X       Y   \n";
 		cout << "   |------|------|\n";
@@ -88,7 +92,7 @@ void output (int& mother, int& father) {
 	}
 }
 
-void loop (int& repeat) {
+void loop (int& repeat) { //Ask if user wants to run again or end
     cout << "\nWould you like to run the program again?" << endl;
     cout << "\n1 to continue, any other number to stop: " << endl;
     cin >> repeat;
